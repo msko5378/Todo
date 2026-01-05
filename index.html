@@ -12,11 +12,11 @@
     <div class="container">
     <h1>Todo List</h1>
     <section class = "input-area">
-    <input type ="text">
-    <button>+</button>
+    <input type ="text" id="task-input">
+    <button id="add-button">+</button>
     </section>
 
-    <section calss=""task-area">
+    <section class="task-area">
     <div class ="task-taps">
         <div id="under-line"></div>
             <div>
@@ -29,10 +29,14 @@
                 완료
             </div>
         </div>
-        <div class="task-list">
+        <div  id="task-board">
+            <div class="task-list">
             <div>task</div>
+            <div>
             <button>Check</button>
             <button>Delete</button>
+            </div>
+            </div>
         </div>
 
     </section>
